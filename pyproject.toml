@@ -1,0 +1,13 @@
+[project]
+name = "battery-trading-arbitrage"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "gurobipy>=13.0.2",
+    "matplotlib>=3.10.9",
+    "numpy>=2.4.6",
+    "pandas>=3.0.3",
+    "plotly>=6.8.0",
+    "pyomo>=6.10.1",
+    "scipy>=1.17.1",
+]

@@ -6,7 +6,7 @@ A deterministic Battery Energy Storage System (BESS) optimization model that max
 The battery charges during lower-price periods, stores energy, and discharges during higher-price periods. The optimization determines the most profitable dispatch schedule while respecting battery power limits, energy capacity, efficiency losses, State of Charge constraints, and an optional charge/discharge exclusivity constraint.
 
 <p align="center">
-  <img src="battery_arbitrage_results.png" alt="Electricity prices, optimized battery charging and discharging, and State of Charge" width="950">
+  <img src="assets/battery_arbitrage_results.png" alt="Electricity prices, optimized battery charging and discharging, and State of Charge" width="950">
 </p>
 
 ## Contents
